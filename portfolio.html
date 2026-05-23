@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edet Charles — Data Analyst, Inventory Specialist & Digital Designer</title>
+<meta name="description" content="Professional portfolio of Edet Charles Uki — Data Analysis, Inventory Management, Financial Reporting, Dashboard Development, Procurement & Creative Design. Lagos, Nigeria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#D4A843;--gold-light:#F0C455;--gold-dim:#8B6914;--gold-glow:rgba(212,168,67,0.25);--gold-glow-strong:rgba(212,168,67,0.5);--black:#050505;--black-2:#0C0C0C;--black-3:#111111;--black-4:#181818;--white:#FAFAFA;--white-dim:rgba(250,250,250,0.7);--white-faint:rgba(250,250,250,0.15);--glass:rgba(255,255,255,0.04);--glass-border:rgba(212,168,67,0.18);--radius:20px;--radius-lg:32px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:0.4}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:var(--black)}::-webkit-scrollbar-thumb{background:var(--gold-dim);border-radius:2px}
+.gold-gradient{background:linear-gradient(135deg,var(--gold-light) 0%,var(--gold) 50%,var(--gold-dim) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.glass-card{background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--glass-border);border-radius:var(--radius)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:50px;font-family:'DM Sans',sans-serif;font-weight:600;font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .35s cubic-bezier(.4,0,.2,1);text-decoration:none;border:none}
+.btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#000;box-shadow:0 0 24px var(--gold-glow),0 4px 16px rgba(0,0,0,.4)}
+.btn-gold:hover{box-shadow:0 0 48px var(--gold-glow-strong),0 8px 32px rgba(0,0,0,.5);transform:translateY(-2px) scale(1.02)}
+.btn-outline{background:transparent;color:var(--gold);border:1.5px solid var(--gold-dim)}
+.btn-outline:hover{background:var(--gold-glow);border-color:var(--gold);box-shadow:0 0 24px var(--gold-glow);transform:translateY(-2px)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 60px;height:80px;display:flex;align-items:center;justify-content:space-between;background:rgba(5,5,5,.85);backdrop-filter:blur(24px);border-bottom:1px solid rgba(212,168,67,.08);transition:all .3s}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.12em;background:linear-gradient(135deg,var(--gold-light),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:40px;list-style:none}
+.nav-links a{color:var(--white-dim);text-decoration:none;font-size:.82rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;transition:color .2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--gold);transition:width .3s}
+.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{width:24px;height:2px;background:var(--gold);border-radius:2px;transition:all .3s}
+
+/* HERO */
+#hero{min-height:100vh;padding:80px 60px 60px;display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center;position:relative;overflow:hidden}
+.hero-orb{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none}
+.hero-orb-1{width:600px;height:600px;background:radial-gradient(circle,rgba(212,168,67,.15) 0%,transparent 70%);top:-200px;right:-100px}
+.hero-orb-2{width:400px;height:400px;background:radial-gradient(circle,rgba(212,168,67,.08) 0%,transparent 70%);bottom:0;left:-100px}
+.hero-left{position:relative;display:flex;flex-direction:column;align-items:center;gap:28px}
+.profile-frame{position:relative;width:380px;height:480px;border-radius:28px;overflow:hidden;border:1px solid var(--glass-border)}
+.profile-frame::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,rgba(5,5,5,.85) 100%);z-index:1}
+.profile-frame img{width:100%;height:100%;object-fit:cover;object-position:top center;filter:grayscale(10%) contrast(1.05)}
+.profile-placeholder{width:100%;height:100%;background:linear-gradient(135deg,#1a1a1a 0%,#111 40%,#1e1a0e 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.profile-glow{position:absolute;inset:-2px;border-radius:30px;background:linear-gradient(135deg,var(--gold) 0%,transparent 40%,transparent 60%,var(--gold-dim) 100%);z-index:-1;opacity:.5}
+.hero-badge{position:absolute;bottom:28px;left:28px;z-index:2;padding:10px 20px;border-radius:50px;background:rgba(212,168,67,.15);border:1px solid var(--gold-dim);backdrop-filter:blur(12px);display:flex;align-items:center;gap:8px}
+.hero-badge-dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px rgba(74,222,128,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.3);opacity:.7}}
+.hero-badge span{font-size:.75rem;color:var(--white-dim);letter-spacing:.06em}
+.hero-stats{display:flex;gap:20px;width:100%}
+.stat-pill{flex:1;padding:14px 10px;border-radius:16px;background:var(--glass);border:1px solid var(--glass-border);text-align:center}
+.stat-pill .num{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--gold);line-height:1}
+.stat-pill .label{font-size:.66rem;color:var(--white-dim);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.hero-right{padding:40px 0;display:flex;flex-direction:column;gap:28px}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;padding:8px 20px;border-radius:50px;border:1px solid var(--gold-dim);font-size:.75rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;width:fit-content}
+.hero-tag::before{content:'✦';font-size:.6rem}
+.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,6.5vw,6rem);line-height:.95;letter-spacing:.02em}
+.hero-sub{font-size:1.05rem;color:var(--white-dim);line-height:1.75;max-width:500px;font-weight:300}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-social{display:flex;gap:14px;align-items:center}
+.social-link{width:44px;height:44px;border-radius:50%;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;color:var(--white-dim);text-decoration:none;font-size:.72rem;font-weight:700;transition:all .3s;letter-spacing:0}
+.social-link:hover{background:var(--gold-glow);border-color:var(--gold);color:var(--gold);box-shadow:0 0 16px var(--gold-glow);transform:translateY(-3px)}
+.scroll-hint{display:flex;align-items:center;gap:12px;color:var(--white-faint);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+.scroll-hint .line{width:40px;height:1px;background:var(--white-faint)}
+
+/* SECTION BASE */
+section{padding:110px 60px}
+.section-label{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:16px}
+.section-label::before{content:'';width:30px;height:1px;background:var(--gold)}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,5vw,4.5rem);line-height:1;letter-spacing:.02em;margin-bottom:20px}
+.section-divider{width:60px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin:16px 0 44px}
+.gold-line{width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent)}
+
+/* ABOUT */
+#about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-text p{color:var(--white-dim);line-height:1.85;font-size:1rem;font-weight:300;margin-bottom:18px}
+.about-text .highlight{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--white);font-style:italic;line-height:1.55;margin-bottom:24px;border-left:2px solid var(--gold);padding-left:20px}
+.about-visual{position:relative}
+.about-card-big{width:100%;aspect-ratio:4/5;border-radius:var(--radius-lg);background:linear-gradient(135deg,#1a1a1a 0%,#0f0f0f 100%);border:1px solid var(--glass-border);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.about-card-big img{width:100%;height:100%;object-fit:cover}
+.about-float-card{position:absolute;bottom:-30px;right:-30px;padding:24px;border-radius:20px;background:rgba(10,10,10,.92);border:1px solid var(--gold-dim);backdrop-filter:blur(20px);min-width:200px}
+.about-float-card .afc-title{font-size:.7rem;color:var(--white-dim);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.about-float-card .afc-value{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--gold);line-height:1}
+.about-float-card .afc-sub{font-size:.75rem;color:var(--white-dim);margin-top:4px}
+
+/* EXPERIENCE TIMELINE */
+#experience{background:var(--black-2)}
+.timeline{position:relative;margin-top:50px;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1.5px;background:linear-gradient(to bottom,var(--gold),var(--gold-dim),transparent)}
+.tl-item{position:relative;margin-bottom:44px;padding:32px 36px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--glass-border);transition:all .35s}
+.tl-item:hover{border-color:var(--gold-dim);box-shadow:0 0 30px rgba(212,168,67,.08),0 16px 40px rgba(0,0,0,.4);transform:translateX(6px)}
+.tl-dot{position:absolute;left:-41px;top:36px;width:18px;height:18px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold-glow);border:2px solid var(--black-2)}
+.tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:12px;flex-wrap:wrap}
+.tl-title{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.tl-company{font-size:.85rem;color:var(--gold);font-weight:500}
+.tl-date{font-size:.75rem;color:var(--white-dim);background:var(--gold-glow);border:1px solid var(--gold-dim);padding:4px 14px;border-radius:50px;white-space:nowrap;flex-shrink:0}
+.tl-item ul{padding-left:18px;margin-top:10px}
+.tl-item ul li{font-size:.85rem;color:var(--white-dim);line-height:1.7;margin-bottom:6px}
+
+/* SKILLS */
+#skills{background:var(--black)}
+.skills-outer{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-top:50px}
+.skills-bars{display:flex;flex-direction:column;gap:20px}
+.skill-row{}
+.skill-row-top{display:flex;justify-content:space-between;margin-bottom:8px}
+.skill-row-top .sname{font-size:.85rem;font-weight:500}
+.skill-row-top .spct{font-size:.8rem;color:var(--gold);font-weight:700}
+.skill-bar{width:100%;height:5px;background:rgba(255,255,255,.06);border-radius:3px;overflow:hidden}
+.skill-fill{height:100%;background:linear-gradient(90deg,var(--gold-light),var(--gold));border-radius:3px;box-shadow:0 0 8px var(--gold-glow);transition:width 1.3s cubic-bezier(.4,0,.2,1)}
+.skills-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.skill-badge{padding:20px;border-radius:16px;background:var(--glass);border:1px solid var(--glass-border);display:flex;flex-direction:column;gap:8px;transition:all .3s}
+.skill-badge:hover{border-color:var(--gold-dim);transform:translateY(-4px)}
+.skill-badge .si{font-size:1.6rem}
+.skill-badge .sn{font-size:.85rem;font-weight:600}
+.skill-badge .sd{font-size:.75rem;color:var(--white-dim)}
+
+/* SERVICES */
+#services{background:var(--black-2)}
+.services-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{padding:36px 32px;border-radius:var(--radius-lg);background:var(--glass);border:1px solid var(--glass-border);transition:all .4s;position:relative;overflow:hidden;cursor:default}
+.service-card::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,var(--gold-glow) 0%,transparent 60%);opacity:0;transition:opacity .5s;border-radius:inherit}
+.service-card:hover{border-color:var(--gold-dim);transform:translateY(-8px)}.service-card:hover::after{opacity:1}
+.service-num{font-family:'Bebas Neue',sans-serif;font-size:3.5rem;color:rgba(212,168,67,.1);line-height:1;margin-bottom:14px}
+.service-card h3{font-size:1.1rem;font-weight:700;margin-bottom:12px}
+.service-card p{font-size:.87rem;color:var(--white-dim);line-height:1.7;margin-bottom:24px}
+.service-tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{padding:5px 13px;border-radius:50px;font-size:.68rem;background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);color:var(--gold);letter-spacing:.05em}
+
+/* PORTFOLIO */
+#portfolio{background:var(--black)}
+.portfolio-controls{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px;gap:20px;flex-wrap:wrap}
+.filter-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.filter-tab{padding:9px 20px;border-radius:50px;font-size:.76rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .25s;border:1.5px solid rgba(255,255,255,.08);background:transparent;color:var(--white-dim)}
+.filter-tab:hover,.filter-tab.active{background:var(--gold-glow);border-color:var(--gold);color:var(--gold);box-shadow:0 0 14px var(--gold-glow)}
+.search-wrap{position:relative}
+.search-input{background:var(--glass);border:1px solid var(--glass-border);border-radius:50px;padding:11px 20px 11px 44px;color:var(--white);font-family:'DM Sans',sans-serif;font-size:.85rem;width:260px;outline:none;transition:border-color .3s}
+.search-input:focus{border-color:var(--gold-dim);box-shadow:0 0 14px var(--gold-glow)}
+.search-input::placeholder{color:rgba(255,255,255,.22)}
+.search-icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--white-faint);font-size:.9rem;pointer-events:none}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.portfolio-card{border-radius:var(--radius);overflow:hidden;background:var(--black-3);border:1px solid var(--glass-border);transition:all .4s cubic-bezier(.4,0,.2,1);cursor:pointer}
+.portfolio-card:hover{border-color:var(--gold-dim);box-shadow:0 0 40px rgba(212,168,67,.12),0 24px 60px rgba(0,0,0,.5);transform:translateY(-8px)}
+.portfolio-thumb{aspect-ratio:4/3;overflow:hidden;position:relative}
+.portfolio-thumb-placeholder{width:100%;height:100%;background:linear-gradient(135deg,#1a1a0f 0%,#111 50%,#0f1a0f 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--white-dim);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;transition:transform .6s}
+.portfolio-card:hover .portfolio-thumb-placeholder{transform:scale(1.05)}
+.portfolio-overlay{position:absolute;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;gap:14px;opacity:0;transition:opacity .35s}
+.portfolio-card:hover .portfolio-overlay{opacity:1}
+.overlay-btn{width:46px;height:46px;border-radius:50%;background:rgba(212,168,67,.15);border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);cursor:pointer;transition:all .2s;font-size:.95rem}
+.overlay-btn:hover{background:var(--gold);color:#000}
+.portfolio-info{padding:22px}
+.portfolio-info .cat{font-size:.68rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:7px}
+.portfolio-info h3{font-size:.95rem;font-weight:600;margin-bottom:7px}
+.portfolio-info p{font-size:.8rem;color:var(--white-dim);line-height:1.55;margin-bottom:14px}
+.portfolio-tags{display:flex;flex-wrap:wrap;gap:5px}
+.portfolio-tag{padding:3px 9px;border-radius:4px;font-size:.63rem;background:rgba(255,255,255,.05);color:var(--white-dim)}
+
+/* FEATURED PROJECTS */
+#projects{background:var(--black-2)}
+.featured-grid{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:auto auto;gap:24px;margin-top:56px}
+.featured-card{border-radius:var(--radius-lg);overflow:hidden;position:relative;cursor:pointer}
+.featured-card.large{grid-row:1/3}
+.featured-placeholder{width:100%;min-height:300px;background:linear-gradient(135deg,#1a1208 0%,#0f0f0f 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--white-dim);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.featured-card.large .featured-placeholder{min-height:580px}
+.featured-card:hover .featured-placeholder{transform:scale(1.04)}
+.featured-info{position:absolute;bottom:0;left:0;right:0;padding:28px;background:linear-gradient(to top,rgba(0,0,0,.95) 0%,transparent 100%);transform:translateY(6px);transition:transform .4s}
+.featured-card:hover .featured-info{transform:translateY(0)}
+.featured-info .cat{font-size:.68rem;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;margin-bottom:7px}
+.featured-info h3{font-size:1.2rem;font-weight:700;margin-bottom:7px}
+.featured-info p{font-size:.8rem;color:var(--white-dim);line-height:1.5}
+.featured-arrow{position:absolute;top:20px;right:20px;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.5);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;color:var(--white);opacity:0;transition:all .35s;backdrop-filter:blur(8px)}
+.featured-card:hover .featured-arrow{opacity:1}
+
+/* ACHIEVEMENT SECTION */
+#achievement{background:var(--black)}
+.achievement-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center;margin-top:50px}
+.achievement-img-wrap{position:relative}
+.achievement-img-wrap img{width:100%;border-radius:var(--radius-lg);border:1px solid var(--gold-dim);box-shadow:0 0 60px rgba(212,168,67,.15),0 30px 80px rgba(0,0,0,.6)}
+.achievement-badge-wrap{position:absolute;top:-20px;right:-20px;padding:16px 22px;border-radius:16px;background:rgba(10,10,10,.92);border:1px solid var(--gold);backdrop-filter:blur(16px);text-align:center}
+.achievement-badge-wrap .ab-icon{font-size:1.6rem;margin-bottom:6px}
+.achievement-badge-wrap .ab-text{font-size:.7rem;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.achievement-text h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,4vw,3.5rem);line-height:1;margin-bottom:20px}
+.achievement-text p{color:var(--white-dim);line-height:1.8;font-size:.95rem;font-weight:300;margin-bottom:18px}
+.achievement-details{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.ach-detail{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:12px;background:var(--glass);border:1px solid var(--glass-border)}
+.ach-detail .adi{font-size:1.1rem}
+.ach-detail .adt{font-size:.85rem;color:var(--white-dim)}
+.ach-detail .adt strong{color:var(--white);display:block;margin-bottom:2px;font-size:.9rem}
+
+/* CATEGORIES */
+#categories{background:var(--black-2)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.cat-card{padding:32px 24px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--glass-border);text-align:center;transition:all .4s;cursor:pointer;position:relative;overflow:hidden}
+.cat-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,var(--gold-glow) 0%,transparent 60%);opacity:0;transition:opacity .5s}
+.cat-card:hover{border-color:var(--gold-dim);transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,.4)}.cat-card:hover::before{opacity:1}
+.cat-icon{font-size:2rem;margin-bottom:14px;display:block}
+.cat-card h3{font-size:.95rem;font-weight:600;margin-bottom:7px}
+.cat-card .count{font-size:.72rem;color:var(--gold);letter-spacing:.06em}
+
+/* TESTIMONIALS */
+#testimonials{background:var(--black);overflow:hidden}
+.testimonials-track{display:flex;gap:24px;margin-top:56px;overflow-x:auto;padding-bottom:16px;scrollbar-width:none;cursor:grab}
+.testimonials-track::-webkit-scrollbar{display:none}
+.testimonial-card{min-width:370px;padding:36px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--glass-border);flex-shrink:0;transition:border-color .3s}
+.testimonial-card:hover{border-color:var(--gold-dim)}
+.test-stars{color:var(--gold);font-size:.9rem;margin-bottom:18px;letter-spacing:4px}
+.test-quote{font-family:'Cormorant Garamond',serif;font-size:1.15rem;line-height:1.65;color:var(--white);margin-bottom:24px;font-style:italic}
+.test-author{display:flex;align-items:center;gap:14px}
+.test-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--gold-dim),var(--black-4));border:2px solid var(--gold-dim);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--gold);flex-shrink:0}
+.test-info .name{font-weight:600;font-size:.88rem;margin-bottom:3px}
+.test-info .role{font-size:.72rem;color:var(--white-dim)}
+
+/* CONTACT */
+#contact{background:var(--black-2)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:80px;align-items:start}
+.contact-info p{color:var(--white-dim);line-height:1.85;font-size:.95rem;font-weight:300;margin-bottom:36px}
+.contact-items{display:flex;flex-direction:column;gap:16px;margin-bottom:36px}
+.contact-item{display:flex;align-items:center;gap:14px;padding:18px;border-radius:14px;background:var(--glass);border:1px solid var(--glass-border)}
+.contact-item-icon{width:42px;height:42px;border-radius:12px;background:var(--gold-glow);border:1px solid var(--gold-dim);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.contact-item-text .label{font-size:.68rem;color:var(--white-dim);letter-spacing:.1em;text-transform:uppercase}
+.contact-item-text .val{font-size:.88rem;color:var(--white);margin-top:3px}
+.contact-form{display:flex;flex-direction:column;gap:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:7px}
+.form-group label{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--white-dim);font-weight:500}
+.form-group input,.form-group textarea,.form-group select{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;padding:13px 17px;color:var(--white);font-family:'DM Sans',sans-serif;font-size:.88rem;outline:none;transition:border-color .3s,box-shadow .3s;resize:none}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold-dim);box-shadow:0 0 14px var(--gold-glow)}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,.2)}
+.form-group select{cursor:pointer}.form-group select option{background:var(--black-3)}
+.form-group textarea{min-height:130px}
+
+/* MOBILE APP CARD */
+.app-section{display:flex;justify-content:center;align-items:center;gap:60px;padding:80px 60px;background:var(--black);border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04)}
+.app-preview-card{width:300px;border-radius:36px;background:var(--black-3);border:1.5px solid var(--glass-border);overflow:hidden;box-shadow:0 0 80px rgba(212,168,67,.12),0 40px 100px rgba(0,0,0,.7)}
+.app-top-bar{padding:14px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.05)}
+.app-notch{width:80px;height:7px;background:#000;border-radius:4px}
+.app-time{font-size:.68rem;color:var(--white-dim);letter-spacing:.1em}
+.app-header{padding:20px 22px 0}
+.app-header .app-title{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--gold)}
+.app-header .app-sub{font-size:.7rem;color:var(--white-dim);margin-top:2px}
+.app-thumb{margin:16px 22px 0;border-radius:16px;aspect-ratio:16/9;background:linear-gradient(135deg,#1a1208 0%,#0f0f0f 100%);display:flex;align-items:center;justify-content:center;border:1px solid var(--glass-border);font-size:.68rem;color:var(--white-dim);letter-spacing:.1em;text-transform:uppercase}
+.app-stats-row{display:flex;padding:16px 22px;border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04);margin-top:16px}
+.app-stat{flex:1;text-align:center}.app-stat:not(:last-child){border-right:1px solid rgba(255,255,255,.06)}
+.app-stat .n{font-family:'Bebas Neue',sans-serif;font-size:1.3rem;color:var(--gold)}
+.app-stat .l{font-size:.58rem;color:var(--white-dim);text-transform:uppercase;letter-spacing:.08em}
+.app-cta{padding:16px 22px;display:flex;gap:8px}
+.app-btn-main{flex:1;padding:11px;border-radius:12px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#000;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-align:center;cursor:pointer;border:none;font-family:'DM Sans',sans-serif}
+.app-btn-sec{width:44px;height:44px;border-radius:12px;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;font-size:.9rem;cursor:pointer}
+.app-preview-text{text-align:left;max-width:380px}
+.app-preview-text .label{font-size:.72rem;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.app-preview-text h3{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;line-height:1;margin-bottom:14px}
+.app-preview-text p{color:var(--white-dim);line-height:1.75;font-size:.88rem;margin-bottom:28px}
+
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);padding:60px 60px 36px}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;margin-bottom:50px}
+.footer-brand .logo{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--gold);letter-spacing:.1em;margin-bottom:12px}
+.footer-brand p{font-size:.83rem;color:var(--white-dim);line-height:1.75;max-width:280px}
+.footer-social{display:flex;gap:9px;margin-top:20px}
+.footer-col h4{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;font-weight:600}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.footer-col ul a{color:var(--white-dim);text-decoration:none;font-size:.83rem;transition:color .2s}.footer-col ul a:hover{color:var(--white)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.06)}
+.footer-bottom p{font-size:.76rem;color:var(--white-faint)}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInLeft{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:translateX(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.animate-in{opacity:0}.animate-in.visible{animation:fadeInUp .7s cubic-bezier(.4,0,.2,1) forwards}
+.hero-left{animation:fadeInLeft .9s cubic-bezier(.4,0,.2,1) .2s both}
+.hero-right{animation:fadeInUp .9s cubic-bezier(.4,0,.2,1) .4s both}
+.profile-frame{animation:float 6s ease-in-out infinite}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.92);backdrop-filter:blur(16px);z-index:2000;display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .35s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{max-width:680px;width:100%;background:var(--black-3);border:1px solid var(--gold-dim);border-radius:var(--radius-lg);padding:44px;position:relative;transform:scale(.92);transition:transform .35s cubic-bezier(.4,0,.2,1)}
+.modal-overlay.open .modal{transform:scale(1)}
+.modal-close{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--white-dim);font-size:.85rem;transition:all .2s}
+.modal-close:hover{color:var(--gold);border-color:var(--gold-dim)}
+.modal-thumb{width:100%;aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,var(--black-4),#1a1208);display:flex;align-items:center;justify-content:center;color:var(--white-dim);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:24px;border:1px solid var(--glass-border)}
+.modal-cat{font-size:.7rem;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;margin-bottom:9px}
+.modal h3{font-size:1.6rem;font-weight:700;margin-bottom:11px}
+.modal p{color:var(--white-dim);line-height:1.7;font-size:.88rem;margin-bottom:18px}
+.modal-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.modal-links{display:flex;gap:14px;flex-wrap:wrap}
+
+/* MOBILE MENU */
+.mobile-menu{position:fixed;inset:0;z-index:999;background:rgba(5,5,5,.98);backdrop-filter:blur(24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transform:translateX(-100%);transition:transform .4s cubic-bezier(.4,0,.2,1)}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:var(--white-dim);text-decoration:none;letter-spacing:.1em;transition:color .2s}.mobile-menu a:hover{color:var(--gold)}
+.mobile-close{position:absolute;top:24px;right:24px;width:42px;height:42px;border-radius:50%;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--white);font-size:1rem}
+
+/* RESPONSIVE */
+@media(max-width:1100px){nav{padding:0 32px}.nav-links{gap:28px}#hero{padding:80px 32px 60px;gap:40px}section{padding:80px 32px}.services-grid{grid-template-columns:1fr 1fr}.portfolio-grid{grid-template-columns:1fr 1fr}.cat-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:36px}.achievement-wrap{gap:40px}.skills-outer{grid-template-columns:1fr}}
+@media(max-width:900px){.nav-links,.nav-cta{display:none}.hamburger{display:flex}#hero{grid-template-columns:1fr;padding-top:100px;text-align:center}.hero-left{align-items:center}.hero-right{align-items:center}.hero-actions,.hero-social{justify-content:center}.hero-tag,.hero-sub{margin:0 auto}.profile-frame{width:300px;height:380px}#about{grid-template-columns:1fr;gap:40px}.about-float-card{right:0}.featured-grid{grid-template-columns:1fr}.featured-card.large{grid-row:auto}.contact-wrap{grid-template-columns:1fr;gap:40px}.app-section{flex-direction:column;padding:60px 32px}.achievement-wrap{grid-template-columns:1fr}.achievement-badge-wrap{top:-12px;right:-12px}}
+@media(max-width:640px){nav{padding:0 18px}#hero{padding:88px 18px 40px}section{padding:60px 18px}.profile-frame{width:260px;height:320px}.services-grid,.skills-outer,.portfolio-grid{grid-template-columns:1fr}.cat-grid{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;gap:10px;text-align:center}.services-header{flex-direction:column;align-items:flex-start;gap:14px}.portfolio-controls{flex-direction:column;align-items:flex-start}.search-input{width:100%}.skills-cards{grid-template-columns:1fr}.hero-stats{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+  <a href="#hero" onclick="closeMobileMenu()">Home</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+  <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <div class="nav-logo">Edet Charles.</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <button onclick="openCVPreview()" class="btn btn-outline" style="padding:10px 22px;font-size:.75rem;">👁 Preview CV</button>
+    <a href="EDET_CHARLES_UKI_CV.pdf" download="EDET_CHARLES_UKI_CV.pdf" class="btn btn-outline" style="padding:10px 22px;font-size:.75rem;">↓ Download CV</a>
+    <a href="#contact" class="btn btn-gold" style="padding:10px 22px;font-size:.75rem;">Hire Me</a>
+  </div>
+  <div class="hamburger" onclick="openMobileMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+
+  <div class="hero-left">
+    <div style="position:relative;display:inline-block;">
+      <div class="profile-glow"></div>
+      <div class="profile-frame">
+        <!-- PHOTO PLACEHOLDER — replace src with your photo file when ready -->
+        <div class="profile-placeholder" id="profilePlaceholder">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none" style="opacity:.3"><circle cx="32" cy="24" r="14" stroke="#D4A843" stroke-width="1.5"/><path d="M8 56c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#D4A843" stroke-width="1.5"/></svg>
+          <p style="color:var(--white-dim);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;">Upload Your Photo</p>
+          <p style="color:var(--gold-dim);font-size:.65rem;text-align:center;max-width:160px;line-height:1.5;">Replace this placeholder with your professional photo</p>
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          <span>Available for Hire</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-pill"><div class="num">3+</div><div class="label">Years Exp.</div></div>
+      <div class="stat-pill"><div class="num">5+</div><div class="label">Companies</div></div>
+      <div class="stat-pill"><div class="num">BSc</div><div class="label">Accounting</div></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-tag">Lagos, Nigeria · Open to Remote</div>
+    <h1 class="hero-title">
+      <span class="gold-gradient">Edet</span><br>
+      Charles<br>
+      <span style="color:var(--white-dim);font-size:.65em;font-family:'DM Sans',sans-serif;font-weight:300;letter-spacing:.01em;text-transform:none;">Uki</span>
+    </h1>
+    <p style="font-size:.8rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-top:-16px;margin-bottom:4px;">Creative Data Analyst · Inventory Specialist · Digital Designer</p>
+    <p class="hero-sub">I help businesses organize data, optimize inventory systems, create professional visual designs, and build efficient reporting solutions using modern digital tools and analytics.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn btn-gold"><span>View Portfolio</span><span>→</span></a>
+      <button onclick="openCVPreview()" class="btn btn-outline">👁 Preview CV</button>
+      <a href="EDET_CHARLES_UKI_CV.pdf" download="EDET_CHARLES_UKI_CV.pdf" class="btn btn-outline">↓ Download CV</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+    <div class="hero-social">
+      <div class="scroll-hint"><span class="line"></span><span>Connect</span></div>
+      <a href="#" class="social-link" title="LinkedIn">in</a>
+      <a href="#" class="social-link" title="Fiverr">fv</a>
+      <a href="#" class="social-link" title="Upwork">uw</a>
+      <a href="#" class="social-link" title="Behance">be</a>
+      <a href="#" class="social-link" title="Instagram">ig</a>
+      <a href="https://wa.me/2349125090580" class="social-link" title="WhatsApp">wa</a>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-text animate-in">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">The Mind<br><span class="gold-gradient">Behind the Work</span></h2>
+    <div class="section-divider"></div>
+    <p class="highlight">"A multi-skilled professional transforming raw information into meaningful insights while delivering clean, modern, and impactful digital solutions."</p>
+    <p>I am a highly motivated and detail-oriented professional with practical experience in accounting, inventory management, procurement operations, financial reporting, and data analytics. I combine analytical thinking with creativity to deliver efficient business solutions, organized systems, and visually engaging digital projects.</p>
+    <p>Over the years, I have worked across finance, audit, inventory control, procurement, and operational reporting environments — developing strong problem-solving abilities, organizational discipline, and deep technical expertise in tools like Excel, Power BI, and QuickBooks.</p>
+    <p>I hold a <strong>BSc. Accounting (Second Class Upper)</strong> from the University of Uyo, Akwa-Ibom, and I am passionate about continuous learning, innovation, and creating impactful work that blends technology, business intelligence, and modern digital creativity.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;">
+      <a href="#contact" class="btn btn-gold">Work With Me</a>
+      <a href="EDET_CHARLES_UKI_CV.pdf" download class="btn btn-outline">Download CV ↓</a>
+    </div>
+  </div>
+
+  <div class="about-visual animate-in">
+    <div class="about-card-big">
+      <div style="width:100%;height:100%;min-height:420px;background:linear-gradient(135deg,#1a1a0f 0%,#111 50%,#0f1a0f 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:var(--white-dim);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;">
+        <svg width="60" height="60" viewBox="0 0 64 64" fill="none" opacity="0.3"><rect x="8" y="8" width="48" height="48" rx="8" stroke="#D4A843" stroke-width="1.5"/><path d="M8 40l14-14 10 10 8-8 16 16" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="24" r="5" stroke="#D4A843" stroke-width="1.5"/></svg>
+        <p>Your Photo Here</p>
+      </div>
+    </div>
+    <div class="about-float-card">
+      <div class="afc-title">Degree</div>
+      <div class="afc-value" style="font-size:1.6rem;">2nd Upper</div>
+      <div class="afc-sub">BSc. Accounting · UniUyo</div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Work History</div>
+  <h2 class="section-title">Professional <span class="gold-gradient">Experience</span></h2>
+  <div class="section-divider"></div>
+
+  <div class="timeline">
+
+    <div class="tl-item animate-in">
+      <div class="tl-dot"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Accountant</div><div class="tl-company">Hospital Assist Nigeria (HAN)</div></div>
+        <div class="tl-date">March 2025 – Present</div>
+      </div>
+      <ul>
+        <li>Tracked, recorded, and reconciled all expenses across six operational centers (HAN Keffi, General Hospital Ikorodu, FMC Ebute Metta, Miracle Merchant, Owerri Specialist Hospital, Head Office) using QuickBooks and Excel.</li>
+        <li>Prepared, reviewed, and updated monthly financial reports and statements for management decision-making.</li>
+        <li>Managed payroll processing ensuring accurate computation and timely disbursement of staff salaries.</li>
+        <li>Monitored Accounts Payable (AP) and Accounts Receivable (AR); provided daily cashflow updates to the Operations Group.</li>
+        <li>Prepared and filed tax returns; supported budgeting, cost-control analysis, and external audit documentation.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item animate-in">
+      <div class="tl-dot"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Inventory Manager & Procurement Officer</div><div class="tl-company">Hospital Assist Nigeria (HAN)</div></div>
+        <div class="tl-date">December 2024</div>
+      </div>
+      <ul>
+        <li>Managed end-to-end inventory operations including stock auditing, warehouse reconciliation, and reporting.</li>
+        <li>Monitored stock levels and implemented reordering processes to prevent stockouts and overstocking.</li>
+        <li>Maintained accurate records of goods received, dispatched, and current stock using Excel and Google Sheets.</li>
+        <li>Conducted regular inventory analysis and built data-driven Power BI dashboards for decision-making.</li>
+        <li>Ensured compliance with procurement policies and optimized purchasing processes for efficiency.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item animate-in">
+      <div class="tl-dot"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Audit Intern</div><div class="tl-company">DC Lloyd and Arnold</div></div>
+        <div class="tl-date">September 2024</div>
+      </div>
+      <ul>
+        <li>Assisted in conducting internal and external audits in line with established audit procedures.</li>
+        <li>Reviewed financial statements and supporting documents for accuracy, completeness, and compliance.</li>
+        <li>Performed account reconciliations and verified transactions against source documents.</li>
+        <li>Prepared audit working papers and presented observations to senior auditors.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item animate-in">
+      <div class="tl-dot"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Bookkeeper</div><div class="tl-company">FirstXpede</div></div>
+        <div class="tl-date">January 2020</div>
+      </div>
+      <ul>
+        <li>Maintained accurate and up-to-date records of all daily financial transactions using Excel systems.</li>
+        <li>Reconciled warehouse inventory; ensured alignment between physical stock and system records.</li>
+        <li>Generated and submitted timely financial and inventory reports to management.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item animate-in">
+      <div class="tl-dot"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Stock Keeper</div><div class="tl-company">FoodWorld</div></div>
+        <div class="tl-date">January 2019</div>
+      </div>
+      <ul>
+        <li>Managed company inventory and ensured accurate tracking of all stock items across multiple warehouse locations.</li>
+        <li>Conducted monthly stock-taking exercises and reconciled discrepancies to maintain accurate stock levels.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item animate-in" style="border-color:rgba(212,168,67,.3);">
+      <div class="tl-dot" style="background:var(--gold-dim)"></div>
+      <div class="tl-top">
+        <div><div class="tl-title">Finance / Account Lead <span style="font-size:.7rem;color:var(--gold);margin-left:8px;">Volunteer</span></div><div class="tl-company">OAF Foundation</div></div>
+        <div class="tl-date">January 2025 – Present</div>
+      </div>
+      <ul>
+        <li>Prepared monthly financial reports, conducted account reconciliations, and developed annual project-specific budgets.</li>
+        <li>Provided financial analysis and strategic planning presentations to leadership.</li>
+        <li>Tracked donations, monitored expenditure against budget, and implemented basic financial controls.</li>
+        <li>Recognized as <strong style="color:var(--gold);">OAF Volunteer of the Year 2025</strong> for active support and service across all OAF projects.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- ACHIEVEMENT -->
+<section id="achievement">
+  <div class="section-label">Recognition</div>
+  <h2 class="section-title">Award & <span class="gold-gradient">Achievement</span></h2>
+  <div class="section-divider"></div>
+
+  <div class="achievement-wrap">
+    <div class="achievement-img-wrap animate-in">
+      <img src="data:image/jpeg;base64,ACHIEVEMENT_B64_PLACEHOLDER" alt="OAF Volunteer of the Year Award — Charles Edet 2025">
+      <div class="achievement-badge-wrap">
+        <div class="ab-icon">🏆</div>
+        <div class="ab-text">Award 2025</div>
+      </div>
+    </div>
+    <div class="achievement-text animate-in">
+      <div class="section-label" style="margin-bottom:12px;">OAF Foundation · 2025</div>
+      <h3>Volunteer of<br><span class="gold-gradient">The Year Award</span></h3>
+      <p>Recognized by the OAF Foundation in 2025 for outstanding active support and volunteer service across all OAF projects throughout the year. This award reflects Charles's dedication, integrity, and commitment to making a positive impact beyond professional responsibilities.</p>
+      <p>The award acknowledges exceptional contributions in financial leadership, community service, and organizational excellence — a testament to the values Charles brings to every engagement.</p>
+      <div class="achievement-details">
+        <div class="ach-detail">
+          <div class="adi">🏅</div>
+          <div class="adt"><strong>OAF Volunteer of the Year</strong>In recognition of active support and volunteer service</div>
+        </div>
+        <div class="ach-detail">
+          <div class="adi">📅</div>
+          <div class="adt"><strong>Year: 2025</strong>OAF Foundation — Lagos, Nigeria</div>
+        </div>
+        <div class="ach-detail">
+          <div class="adi">💼</div>
+          <div class="adt"><strong>Role: Finance / Account Lead</strong>Budgeting, reconciliation & financial reporting</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">Expertise</div>
+  <h2 class="section-title">Skills & <span class="gold-gradient">Capabilities</span></h2>
+  <div class="section-divider"></div>
+
+  <div class="skills-outer">
+    <div class="skills-bars">
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Data Analysis</span><span class="spct">95%</span></div><div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Microsoft Excel</span><span class="spct">95%</span></div><div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Communication & Teamwork</span><span class="spct">95%</span></div><div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Inventory Management</span><span class="spct">92%</span></div><div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Financial Reporting</span><span class="spct">90%</span></div><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Procurement Operations</span><span class="spct">90%</span></div><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Power BI</span><span class="spct">88%</span></div><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Dashboard Design</span><span class="spct">85%</span></div><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">Graphic Design (Canva / CorelDRAW)</span><span class="spct">82%</span></div><div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div></div>
+      <div class="skill-row"><div class="skill-row-top"><span class="sname">QuickBooks / Zoho</span><span class="spct">80%</span></div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+    </div>
+    <div class="skills-cards">
+      <div class="skill-badge"><div class="si">📊</div><div class="sn">Microsoft Excel</div><div class="sd">Advanced formulas, pivot tables, dashboards</div></div>
+      <div class="skill-badge"><div class="si">📈</div><div class="sn">Power BI</div><div class="sd">Data visualization & business intelligence</div></div>
+      <div class="skill-badge"><div class="si">🔄</div><div class="sn">Power Query</div><div class="sd">Data transformation & automation</div></div>
+      <div class="skill-badge"><div class="si">📋</div><div class="sn">Google Sheets</div><div class="sd">Cloud-based data tracking & reporting</div></div>
+      <div class="skill-badge"><div class="si">📦</div><div class="sn">Zoho Inventory</div><div class="sd">Stock control & vendor management</div></div>
+      <div class="skill-badge"><div class="si">💰</div><div class="sn">QuickBooks</div><div class="sd">Financial & inventory operations</div></div>
+      <div class="skill-badge"><div class="si">🎨</div><div class="sn">Canva & CorelDRAW</div><div class="sd">Creative design & branding</div></div>
+      <div class="skill-badge"><div class="si">📐</div><div class="sn">SPSS</div><div class="sd">Statistical analysis for research</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header">
+    <div>
+      <div class="section-label">What I Offer</div>
+      <h2 class="section-title">My <span class="gold-gradient">Services</span></h2>
+    </div>
+    <a href="#contact" class="btn btn-outline">Get a Quote →</a>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card animate-in">
+      <div class="service-num">01</div>
+      <h3>Data Analysis & Reporting</h3>
+      <p>Transforming raw business data into clear, actionable insights using Excel, Power BI, and automated reporting dashboards tailored to your decision-making needs.</p>
+      <div class="service-tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Dashboards</span><span class="tag">SPSS</span></div>
+    </div>
+    <div class="service-card animate-in">
+      <div class="service-num">02</div>
+      <h3>Inventory Management</h3>
+      <p>Professional inventory tracking, stock reconciliation, warehouse reporting, and procurement monitoring — ensuring your stock levels are always accurate and optimized.</p>
+      <div class="service-tags"><span class="tag">Stock Control</span><span class="tag">Zoho</span><span class="tag">Reconciliation</span></div>
+    </div>
+    <div class="service-card animate-in">
+      <div class="service-num">03</div>
+      <h3>Financial Reporting</h3>
+      <p>Preparation of accurate financial records, reconciliations, expense tracking, payroll processing, tax returns, and operational reporting for businesses of all sizes.</p>
+      <div class="service-tags"><span class="tag">QuickBooks</span><span class="tag">Tax Returns</span><span class="tag">Payroll</span></div>
+    </div>
+    <div class="service-card animate-in">
+      <div class="service-num">04</div>
+      <h3>Dashboard Development</h3>
+      <p>Building interactive dashboards and automated spreadsheet systems using Excel and Power BI to empower faster, smarter business decision-making.</p>
+      <div class="service-tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Automation</span><span class="tag">Power Query</span></div>
+    </div>
+    <div class="service-card animate-in">
+      <div class="service-num">05</div>
+      <h3>Procurement & Operations</h3>
+      <p>Efficient vendor coordination, stock planning, purchasing process management, and operational support to reduce costs and improve supply chain reliability.</p>
+      <div class="service-tags"><span class="tag">Procurement</span><span class="tag">Vendor Mgmt</span><span class="tag">Cost Control</span></div>
+    </div>
+    <div class="service-card animate-in">
+      <div class="service-num">06</div>
+      <h3>Graphic Design</h3>
+      <p>Creative social media designs, portfolio layouts, branding materials, and modern visual content using Canva and CorelDRAW for a polished professional presence.</p>
+      <div class="service-tags"><span class="tag">Canva</span><span class="tag">CorelDRAW</span><span class="tag">Branding</span><span class="tag">Social Media</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-label">My Work</div>
+  <h2 class="section-title">Portfolio <span class="gold-gradient">Archive</span></h2>
+  <div class="section-divider"></div>
+
+  <div class="portfolio-controls">
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab active" data-filter="all">All Work</button>
+      <button class="filter-tab" data-filter="data-analysis">Data Analysis</button>
+      <button class="filter-tab" data-filter="dashboard">Dashboards</button>
+      <button class="filter-tab" data-filter="inventory">Inventory</button>
+      <button class="filter-tab" data-filter="financial">Financial</button>
+      <button class="filter-tab" data-filter="design">Design</button>
+      <button class="filter-tab" data-filter="audit">Audit</button>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" type="text" id="portfolioSearch" placeholder="Search projects…">
+    </div>
+  </div>
+
+  <div class="portfolio-grid" id="portfolioGrid">
+
+    <div class="portfolio-card" data-cat="data-analysis" data-title="Sales Performance Analysis">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><path d="M6 32c5-8 8-4 12-12s7-4 16 4" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Sales Performance Analysis','Data Analysis','A comprehensive sales performance analysis built in Excel and Power BI for a multi-branch business. Includes trend analysis, KPI tracking, regional breakdowns, and automated monthly summaries.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Data Analysis</div><h3>Sales Performance Analysis</h3><p>Multi-branch sales trend analysis with KPI tracking and Power BI visualization.</p><div class="portfolio-tags"><span class="portfolio-tag">Excel</span><span class="portfolio-tag">Power BI</span><span class="portfolio-tag">KPIs</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="dashboard" data-title="Hospital Finance Dashboard">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><rect x="4" y="4" width="14" height="14" rx="2" stroke="#D4A843" stroke-width="1.5"/><rect x="22" y="4" width="14" height="8" rx="2" stroke="#D4A843" stroke-width="1.5"/><rect x="4" y="22" width="32" height="14" rx="2" stroke="#D4A843" stroke-width="1.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Hospital Finance Dashboard','Dashboard','An interactive Power BI dashboard built for Hospital Assist Nigeria tracking expenses, cashflow, payroll, and AP/AR across six operational centers in real time.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Dashboard</div><h3>Hospital Finance Dashboard</h3><p>Real-time Power BI dashboard tracking expenses and cashflow across 6 centers.</p><div class="portfolio-tags"><span class="portfolio-tag">Power BI</span><span class="portfolio-tag">Healthcare</span><span class="portfolio-tag">Finance</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="inventory" data-title="Warehouse Inventory System">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><rect x="4" y="16" width="32" height="20" rx="2" stroke="#D4A843" stroke-width="1.5"/><path d="M12 16V10a8 8 0 0116 0v6" stroke="#D4A843" stroke-width="1.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Warehouse Inventory System','Inventory Management','A complete Excel-based inventory management system for HAN with automated stock alerts, reorder levels, goods received notes, and monthly reconciliation reports.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Inventory</div><h3>Warehouse Inventory System</h3><p>Excel-based stock management with automated alerts and monthly reconciliation.</p><div class="portfolio-tags"><span class="portfolio-tag">Excel</span><span class="portfolio-tag">Stock Control</span><span class="portfolio-tag">Automation</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="financial" data-title="Monthly Financial Report">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><path d="M8 36V10l8-6h16v32H8z" stroke="#D4A843" stroke-width="1.5"/><line x1="14" y1="18" x2="26" y2="18" stroke="#D4A843" stroke-width="1.5"/><line x1="14" y1="24" x2="26" y2="24" stroke="#D4A843" stroke-width="1.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Monthly Financial Report','Financial Reporting','Comprehensive monthly financial statements prepared for management at Hospital Assist Nigeria — covering P&L, balance sheet, cashflow, payroll summary, and variance analysis.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Financial</div><h3>Monthly Financial Report</h3><p>Full P&L, cashflow, payroll summary and variance analysis for management.</p><div class="portfolio-tags"><span class="portfolio-tag">Accounting</span><span class="portfolio-tag">QuickBooks</span><span class="portfolio-tag">Reporting</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="audit" data-title="Audit Working Papers">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><rect x="6" y="4" width="28" height="32" rx="3" stroke="#D4A843" stroke-width="1.5"/><path d="M14 14l3 3 7-7" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/><line x1="14" y1="24" x2="26" y2="24" stroke="#D4A843" stroke-width="1.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Audit Working Papers','Audit Documentation','Structured audit working paper files prepared during internship at DC Lloyd and Arnold — including reconciliations, sampling documentation, internal control assessments, and audit observations.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Audit</div><h3>Audit Working Papers</h3><p>Structured audit documentation, reconciliations, and internal control assessments.</p><div class="portfolio-tags"><span class="portfolio-tag">Auditing</span><span class="portfolio-tag">Compliance</span><span class="portfolio-tag">Documentation</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="design" data-title="Brand & Social Media Designs">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><circle cx="20" cy="20" r="14" stroke="#D4A843" stroke-width="1.5"/><path d="M14 20h12M20 14v12" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Brand & Social Media Designs','Graphic Design','Creative social media content, flyers, and brand identity materials designed using Canva and CorelDRAW for personal and client projects — clean, modern, and impactful visuals.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Design</div><h3>Brand & Social Media Designs</h3><p>Creative flyers, social content, and branding materials using Canva & CorelDRAW.</p><div class="portfolio-tags"><span class="portfolio-tag">Canva</span><span class="portfolio-tag">CorelDRAW</span><span class="portfolio-tag">Branding</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="dashboard" data-title="OAF Foundation Budget Tracker">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><rect x="4" y="4" width="32" height="32" rx="4" stroke="#D4A843" stroke-width="1.5"/><path d="M4 20h32M20 4v32" stroke="#D4A843" stroke-width="1" opacity="0.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('OAF Foundation Budget Tracker','Dashboard','An Excel-based budget tracking and reporting tool built for OAF Foundation — monitoring donations, expenditure vs. budget, project-specific allocations, and generating monthly financial summaries.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Dashboard</div><h3>OAF Foundation Budget Tracker</h3><p>Donation & expenditure tracking tool with monthly financial summaries.</p><div class="portfolio-tags"><span class="portfolio-tag">Excel</span><span class="portfolio-tag">NGO Finance</span><span class="portfolio-tag">Budgeting</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="financial" data-title="Procurement & Cost Analysis">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><path d="M8 32l8-8 6 4 10-14 6 4" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Procurement & Cost Analysis','Financial Reporting','A detailed procurement and cost analysis report covering vendor comparisons, purchase history, cost savings achieved, and spending forecasts for supply chain optimization.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Financial</div><h3>Procurement & Cost Analysis</h3><p>Vendor comparisons, purchase history, and supply chain spending forecasts.</p><div class="portfolio-tags"><span class="portfolio-tag">Procurement</span><span class="portfolio-tag">Cost Analysis</span><span class="portfolio-tag">Excel</span></div></div>
+    </div>
+
+    <div class="portfolio-card" data-cat="data-analysis" data-title="Inventory Audit Report">
+      <div class="portfolio-thumb"><div class="portfolio-thumb-placeholder"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.4"><rect x="6" y="4" width="28" height="32" rx="3" stroke="#D4A843" stroke-width="1.5"/><line x1="12" y1="14" x2="28" y2="14" stroke="#D4A843" stroke-width="1.5"/><line x1="12" y1="20" x2="28" y2="20" stroke="#D4A843" stroke-width="1.5"/><line x1="12" y1="26" x2="20" y2="26" stroke="#D4A843" stroke-width="1.5"/></svg><span>Add Image</span></div><div class="portfolio-overlay"><div class="overlay-btn" onclick="openModal('Inventory Audit Report','Data Analysis','A full inventory audit report with discrepancy analysis, variance explanations, stock valuation, and recommended corrective actions for a healthcare supply warehouse.')">👁</div><div class="overlay-btn">↗</div></div></div>
+      <div class="portfolio-info"><div class="cat">Data Analysis</div><h3>Inventory Audit Report</h3><p>Full discrepancy analysis, stock valuation, and corrective action recommendations.</p><div class="portfolio-tags"><span class="portfolio-tag">Inventory Audit</span><span class="portfolio-tag">Analysis</span><span class="portfolio-tag">Reporting</span></div></div>
+    </div>
+
+  </div>
+
+  <div style="display:flex;justify-content:center;margin-top:56px;">
+    <button class="btn btn-outline">Load More Projects ↓</button>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- FEATURED PROJECTS -->
+<section id="projects">
+  <div class="section-label">Highlights</div>
+  <h2 class="section-title">Featured <span class="gold-gradient">Projects</span></h2>
+  <div class="section-divider"></div>
+
+  <div class="featured-grid">
+    <div class="featured-card large animate-in">
+      <div class="featured-placeholder" style="background:linear-gradient(135deg,#1a1208 0%,#0f0f0f 60%,#111a08 100%)">
+        <svg width="56" height="56" viewBox="0 0 64 64" fill="none" opacity="0.25"><rect x="8" y="8" width="48" height="48" rx="8" stroke="#D4A843" stroke-width="1.5"/><path d="M8 40l14-14 10 10 8-8 16 16" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span style="font-size:.68rem;color:rgba(255,255,255,.18);letter-spacing:.1em;text-transform:uppercase;">Upload Project Screenshot</span>
+      </div>
+      <div class="featured-info">
+        <div class="cat">Power BI · Excel · Healthcare</div>
+        <h3>Hospital Assist Nigeria — Finance & Inventory Dashboard</h3>
+        <p>Multi-center financial tracking, payroll management, AP/AR monitoring, and real-time inventory reporting across 6 operational sites.</p>
+      </div>
+      <div class="featured-arrow">↗</div>
+    </div>
+    <div class="featured-card animate-in">
+      <div class="featured-placeholder" style="min-height:260px;background:linear-gradient(135deg,#0f1a0f 0%,#0f0f0f 100%)">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.25"><path d="M6 32c5-8 8-4 12-12s7-4 16 4" stroke="#D4A843" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span style="font-size:.62rem;color:rgba(255,255,255,.18);letter-spacing:.1em;text-transform:uppercase;">Add Screenshot</span>
+      </div>
+      <div class="featured-info">
+        <div class="cat">Data Analysis · Excel</div>
+        <h3>OAF Foundation Budget & Donor Tracker</h3>
+        <p>Automated budget monitoring, donation tracking, and monthly financial summaries for a non-profit foundation.</p>
+      </div>
+      <div class="featured-arrow">↗</div>
+    </div>
+    <div class="featured-card animate-in">
+      <div class="featured-placeholder" style="min-height:260px;background:linear-gradient(135deg,#1a0f0f 0%,#0f0f0f 100%)">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" opacity="0.25"><rect x="4" y="16" width="32" height="20" rx="2" stroke="#D4A843" stroke-width="1.5"/><path d="M12 16V10a8 8 0 0116 0v6" stroke="#D4A843" stroke-width="1.5"/></svg>
+        <span style="font-size:.62rem;color:rgba(255,255,255,.18);letter-spacing:.1em;text-transform:uppercase;">Add Screenshot</span>
+      </div>
+      <div class="featured-info">
+        <div class="cat">Inventory · Procurement</div>
+        <h3>Warehouse Stock Management System</h3>
+        <p>End-to-end inventory control system with automated reorder alerts, GRN tracking, and warehouse reconciliation.</p>
+      </div>
+      <div class="featured-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div style="text-align:center;">
+    <div class="section-label" style="justify-content:center;">Browse By Type</div>
+    <h2 class="section-title">Work <span class="gold-gradient">Categories</span></h2>
+  </div>
+  <div class="cat-grid">
+    <div class="cat-card animate-in" onclick="filterByCategory('data-analysis')"><span class="cat-icon">📊</span><h3>Data Analysis</h3><div class="count">3 Projects</div></div>
+    <div class="cat-card animate-in" onclick="filterByCategory('dashboard')"><span class="cat-icon">🖥️</span><h3>Dashboards</h3><div class="count">2 Projects</div></div>
+    <div class="cat-card animate-in" onclick="filterByCategory('inventory')"><span class="cat-icon">📦</span><h3>Inventory Mgmt</h3><div class="count">2 Projects</div></div>
+    <div class="cat-card animate-in" onclick="filterByCategory('financial')"><span class="cat-icon">💰</span><h3>Financial Reports</h3><div class="count">2 Projects</div></div>
+    <div class="cat-card animate-in" onclick="filterByCategory('audit')"><span class="cat-icon">🔍</span><h3>Audit Docs</h3><div class="count">1 Project</div></div>
+    <div class="cat-card animate-in" onclick="filterByCategory('design')"><span class="cat-icon">🎨</span><h3>Graphic Design</h3><div class="count">1 Project</div></div>
+    <div class="cat-card animate-in"><span class="cat-icon">🧾</span><h3>Tax & Payroll</h3><div class="count">Coming Soon</div></div>
+    <div class="cat-card animate-in"><span class="cat-icon">📐</span><h3>Spreadsheet Auto.</h3><div class="count">Coming Soon</div></div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-label">What Clients Say</div>
+  <h2 class="section-title">Testimonials</h2>
+  <div class="section-divider"></div>
+  <div class="testimonials-track" id="testimonialsTrack">
+    <div class="testimonial-card"><div class="test-stars">★★★★★</div><p class="test-quote">"Professional, organized, and highly skilled in data reporting and inventory operations. Charles delivered accurate, insightful reports that transformed how we track our finances."</p><div class="test-author"><div class="test-avatar">C1</div><div class="test-info"><div class="name">Client Name — Placeholder</div><div class="role">CEO / Manager · Company Name</div></div></div></div>
+    <div class="testimonial-card"><div class="test-stars">★★★★★</div><p class="test-quote">"Delivered accurate financial reports and significantly improved our inventory tracking system. His Power BI dashboards gave us real-time visibility we never had before."</p><div class="test-author"><div class="test-avatar">C2</div><div class="test-info"><div class="name">Client Name — Placeholder</div><div class="role">Operations Director · Company Name</div></div></div></div>
+    <div class="testimonial-card"><div class="test-stars">★★★★★</div><p class="test-quote">"Creative, detail-oriented, and excellent with dashboards and visual reporting. Charles brought clarity to our data and made complex numbers easy to understand."</p><div class="test-author"><div class="test-avatar">C3</div><div class="test-info"><div class="name">Client Name — Placeholder</div><div class="role">Finance Lead · Organization Name</div></div></div></div>
+    <div class="testimonial-card"><div class="test-stars">★★★★★</div><p class="test-quote">"His work on our procurement and expense tracking saved us both time and money. Highly recommended for any business needing structured financial reporting and analysis."</p><div class="test-author"><div class="test-avatar">C4</div><div class="test-info"><div class="name">Client Name — Placeholder</div><div class="role">Founder · Business Name</div></div></div></div>
+  </div>
+  <p style="text-align:center;color:var(--white-dim);font-size:.78rem;margin-top:20px;letter-spacing:.06em;">← Drag to scroll · Replace placeholders with real client reviews →</p>
+</section>
+
+<!-- MOBILE APP PREVIEW -->
+<div class="app-section">
+  <div class="app-preview-card">
+    <div class="app-top-bar"><div class="app-notch"></div><div class="app-time">12:00</div></div>
+    <div class="app-header"><div class="app-title">Edet Charles</div><div class="app-sub">Data Analyst · Lagos, Nigeria</div></div>
+    <div class="app-thumb">Portfolio Preview</div>
+    <div class="app-stats-row">
+      <div class="app-stat"><div class="n">3+</div><div class="l">Yrs Exp</div></div>
+      <div class="app-stat"><div class="n">9+</div><div class="l">Projects</div></div>
+      <div class="app-stat"><div class="n">5★</div><div class="l">Quality</div></div>
+    </div>
+    <div class="app-cta"><button class="app-btn-main">View Portfolio</button><div class="app-btn-sec">💼</div></div>
+  </div>
+  <div class="app-preview-text">
+    <div class="label">Accessible Everywhere</div>
+    <h3>Portfolio<br><span class="gold-gradient">On Any Device</span></h3>
+    <p>This portfolio is fully responsive — clients and employers can view Charles's work seamlessly on mobile, tablet, or desktop, anytime, anywhere.</p>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div style="padding:14px 20px;border-radius:14px;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;gap:12px;"><span style="font-size:1.3rem;">📱</span><div><div style="font-size:.65rem;color:var(--white-dim);text-transform:uppercase;letter-spacing:.08em;">Fully Responsive</div><div style="font-size:.88rem;font-weight:600;">Mobile · Tablet · Desktop</div></div></div>
+      <div style="padding:14px 20px;border-radius:14px;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;gap:12px;"><span style="font-size:1.3rem;">🌍</span><div><div style="font-size:.65rem;color:var(--white-dim);text-transform:uppercase;letter-spacing:.08em;">Available Globally</div><div style="font-size:.88rem;font-weight:600;">Open to Remote Opportunities</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info animate-in">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's Work<br><span class="gold-gradient">Together</span></h2>
+      <p>Ready to discuss your project or have a question about data analysis, financial reporting, inventory management, or design? Reach out — I respond within 24 hours and I'm open to freelance, contract, and remote opportunities.</p>
+      <div class="contact-items">
+        <div class="contact-item"><div class="contact-item-icon">📧</div><div class="contact-item-text"><div class="label">Email Address</div><div class="val">edetcharles46@gmail.com</div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">📞</div><div class="contact-item-text"><div class="label">Phone / WhatsApp</div><div class="val">09125090580 · 07075140934</div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">📍</div><div class="contact-item-text"><div class="label">Location</div><div class="val">Lagos, Nigeria · Open to Remote</div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">💼</div><div class="contact-item-text"><div class="label">Availability</div><div class="val">Freelance · Contract · Remote</div></div></div>
+      </div>
+      <div>
+        <div style="font-size:.7rem;color:var(--white-dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;">Find Me On</div>
+        <div style="display:flex;gap:9px;flex-wrap:wrap;">
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+          <a href="#" class="social-link" title="Fiverr">fv</a>
+          <a href="#" class="social-link" title="Upwork">uw</a>
+          <a href="#" class="social-link" title="Behance">be</a>
+          <a href="#" class="social-link" title="Instagram">ig</a>
+          <a href="https://wa.me/2349125090580" class="social-link" title="WhatsApp">wa</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form animate-in">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="John"></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Doe"></div>
+      </div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="john@example.com"></div>
+      <div class="form-group"><label>Phone / WhatsApp (Optional)</label><input type="text" placeholder="+234 000 000 0000"></div>
+      <div class="form-group"><label>Service Needed</label>
+        <select>
+          <option>Select a Service</option>
+          <option>Data Analysis & Reporting</option>
+          <option>Dashboard Development (Excel / Power BI)</option>
+          <option>Inventory Management</option>
+          <option>Financial Reporting & Accounting</option>
+          <option>Procurement & Operations Support</option>
+          <option>Graphic Design</option>
+          <option>Other Inquiry</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Budget Range</label>
+        <select>
+          <option>Select Budget Range</option>
+          <option>Under ₦50,000</option>
+          <option>₦50,000 – ₦150,000</option>
+          <option>₦150,000 – ₦500,000</option>
+          <option>₦500,000+</option>
+          <option>Negotiable / Let's Discuss</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message</label><textarea placeholder="Tell me about your project, goals, and timeline…"></textarea></div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;" onclick="submitForm()">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">Edet Charles.</div>
+      <p>Data Analyst · Inventory Specialist · Digital Designer. Based in Lagos, Nigeria. Open to freelance, contract, and remote opportunities worldwide.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link" title="LinkedIn">in</a>
+        <a href="#" class="social-link" title="Fiverr">fv</a>
+        <a href="#" class="social-link" title="Behance">be</a>
+        <a href="https://wa.me/2349125090580" class="social-link" title="WhatsApp">wa</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Data Analysis</a></li>
+        <li><a href="#">Power BI Dashboards</a></li>
+        <li><a href="#">Inventory Management</a></li>
+        <li><a href="#">Financial Reporting</a></li>
+        <li><a href="#">Procurement Support</a></li>
+        <li><a href="#">Graphic Design</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Fiverr</a></li>
+        <li><a href="#">Upwork</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="https://wa.me/2349125090580">WhatsApp</a></li>
+        <li><a href="EDET_CHARLES_UKI_CV.pdf" download>Download CV ↓</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Edet Charles Uki — All rights reserved.</p>
+    <p style="color:var(--gold-dim);">Lagos, Nigeria · edetcharles46@gmail.com</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModal(event)">
+  <div class="modal">
+    <div class="modal-close" onclick="closeModalDirect()">✕</div>
+    <div class="modal-thumb" id="modalThumb">Project Preview — Add screenshot when available</div>
+    <div class="modal-cat" id="modalCat">Category</div>
+    <h3 id="modalTitle">Project Title</h3>
+    <p id="modalDesc">Description</p>
+    <div class="modal-tags" id="modalTags"></div>
+    <div class="modal-links">
+      <a href="#" class="btn btn-gold" style="font-size:.78rem;padding:11px 22px;">View Full Project →</a>
+      <a href="#contact" class="btn btn-outline" style="font-size:.78rem;padding:11px 22px;">Request This Service</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// NAV SCROLL
+window.addEventListener('scroll',()=>{const n=document.getElementById('navbar');if(window.scrollY>60){n.style.borderBottomColor='rgba(212,168,67,.15)';n.style.background='rgba(5,5,5,.96)'}else{n.style.borderBottomColor='rgba(212,168,67,.08)';n.style.background='rgba(5,5,5,.85)'}});
+
+// MOBILE MENU
+function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open')}
+function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open')}
+
+// SCROLL ANIMATIONS
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*80)})},{threshold:.1});
+document.querySelectorAll('.animate-in').forEach(el=>obs.observe(el));
+
+// SKILL BAR ANIMATION
+const skillObs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.skill-fill').forEach(b=>{const w=b.style.width;b.style.width='0';setTimeout(()=>{b.style.width=w},200)})}})},{threshold:.3});
+const sk=document.getElementById('skills');if(sk)skillObs.observe(sk);
+
+// PORTFOLIO FILTER
+const pItems=Array.from(document.querySelectorAll('.portfolio-card'));
+document.getElementById('filterTabs').addEventListener('click',e=>{
+  const tab=e.target.closest('.filter-tab');if(!tab)return;
+  document.querySelectorAll('.filter-tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');
+  const f=tab.dataset.filter;
+  pItems.forEach(item=>{const show=f==='all'||item.dataset.cat===f;item.style.display=show?'':'none';if(show){item.style.animation='fadeInUp .5s ease both';setTimeout(()=>{item.style.animation=''},600)}});
+});
+
+// SEARCH
+document.getElementById('portfolioSearch').addEventListener('input',e=>{
+  const q=e.target.value.toLowerCase();
+  pItems.forEach(item=>{const t=(item.dataset.title||'').toLowerCase();const c=(item.dataset.cat||'').toLowerCase();const x=item.innerText.toLowerCase();item.style.display=(t.includes(q)||c.includes(q)||x.includes(q))?'':'none'});
+});
+
+// CATEGORY CLICK
+function filterByCategory(cat){
+  document.getElementById('portfolio').scrollIntoView({behavior:'smooth'});
+  setTimeout(()=>{document.querySelectorAll('.filter-tab').forEach(t=>t.classList.toggle('active',t.dataset.filter===cat));pItems.forEach(item=>{item.style.display=item.dataset.cat===cat?'':'none'})},600);
+}
+
+// MODAL
+function openModal(title,cat,desc){
+  document.getElementById('modalTitle').textContent=title;
+  document.getElementById('modalCat').textContent=cat;
+  document.getElementById('modalDesc').textContent=desc;
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(e){if(e.target===document.getElementById('modal'))closeModalDirect()}
+function closeModalDirect(){document.getElementById('modal').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModalDirect()});
+
+// TESTIMONIALS DRAG
+const track=document.getElementById('testimonialsTrack');
+if(track){let isDown=false,startX,scrollLeft;
+  track.addEventListener('mousedown',e=>{isDown=true;startX=e.pageX-track.offsetLeft;scrollLeft=track.scrollLeft});
+  track.addEventListener('mouseleave',()=>{isDown=false});
+  track.addEventListener('mouseup',()=>{isDown=false});
+  track.addEventListener('mousemove',e=>{if(!isDown)return;e.preventDefault();const x=e.pageX-track.offsetLeft;track.scrollLeft=scrollLeft-(x-startX)*1.5});
+}
+
+// CONTACT FORM
+function submitForm(){const btn=event.target;btn.textContent='Sending…';btn.style.opacity='.7';setTimeout(()=>{btn.textContent='✓ Message Sent!';btn.style.opacity='1';btn.style.background='linear-gradient(135deg,#4ade80,#22c55e)';setTimeout(()=>{btn.textContent='Send Message →';btn.style.background=''},3000)},1500)}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}})});
+
+// CV PREVIEW MODAL
+function openCVPreview(){
+  const url=document.getElementById('cvDownloadHidden').getAttribute('data-url')||'EDET_CHARLES_UKI_CV.pdf';
+  const ov=document.getElementById('cvPreviewOverlay');
+  const frame=document.getElementById('cvPreviewFrame');
+  frame.src=url;
+  ov.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeCVPreview(){
+  document.getElementById('cvPreviewOverlay').classList.remove('open');
+  document.getElementById('cvPreviewFrame').src='';
+  document.body.style.overflow='';
+}
+</script>
+
+<!-- CV PREVIEW MODAL -->
+<div id="cvPreviewOverlay" style="position:fixed;inset:0;background:rgba(0,0,0,.96);backdrop-filter:blur(20px);z-index:3000;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .35s;">
+  <div style="padding:16px 24px;display:flex;align-items:center;justify-content:space-between;background:rgba(10,10,10,.9);border-bottom:1px solid rgba(212,168,67,.15);">
+    <div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.1em;background:linear-gradient(135deg,#F0C455,#D4A843);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Edet Charles Uki — CV Preview</div>
+      <div style="font-size:.7rem;color:rgba(250,250,250,.5);letter-spacing:.08em;text-transform:uppercase;">EDET_CHARLES_UKI_CV.pdf</div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <a id="cvModalDownload" href="EDET_CHARLES_UKI_CV.pdf" download="EDET_CHARLES_UKI_CV.pdf" style="padding:9px 20px;border-radius:50px;background:linear-gradient(135deg,#F0C455,#D4A843);color:#000;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">↓ Download CV</a>
+      <button onclick="closeCVPreview()" style="padding:9px 20px;border-radius:50px;background:transparent;border:1.5px solid rgba(212,168,67,.3);color:rgba(212,168,67,0.8);font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;">✕ Close</button>
+    </div>
+  </div>
+  <iframe id="cvPreviewFrame" src="" style="flex:1;border:none;background:#fff;"></iframe>
+</div>
+<script>
+document.getElementById('cvPreviewOverlay').addEventListener('transitionend',function(){});
+// Make overlay functional
+const cvOv=document.getElementById('cvPreviewOverlay');
+const origOpen=window.openCVPreview;
+window.openCVPreview=function(){
+  cvOv.style.opacity='1';cvOv.style.pointerEvents='all';
+  const url=document.getElementById('cvDownloadHidden').getAttribute('data-url')||'EDET_CHARLES_UKI_CV.pdf';
+  document.getElementById('cvPreviewFrame').src=url;
+  document.getElementById('cvModalDownload').href=url;
+  document.body.style.overflow='hidden';
+};
+window.closeCVPreview=function(){
+  cvOv.style.opacity='0';cvOv.style.pointerEvents='none';
+  document.getElementById('cvPreviewFrame').src='';
+  document.body.style.overflow='';
+};
+</script>
+
+<!-- HIDDEN CV URL HOLDER -->
+<a id="cvDownloadHidden" data-url="EDET_CHARLES_UKI_CV.pdf" style="display:none;"></a>
+
+<!-- FLOATING ASSET MANAGER BUTTON -->
+<a href="assets-manager.html" title="Manage Portfolio Assets (Admin)" style="position:fixed;bottom:28px;right:28px;z-index:500;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#F0C455,#D4A843);display:flex;align-items:center;justify-content:center;font-size:1.3rem;box-shadow:0 0 24px rgba(212,168,67,0.4),0 8px 24px rgba(0,0,0,0.5);transition:all .3s;text-decoration:none;" onmouseover="this.style.transform='scale(1.12)';this.style.boxShadow='0 0 40px rgba(212,168,67,0.7),0 12px 32px rgba(0,0,0,0.6)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 24px rgba(212,168,67,0.4),0 8px 24px rgba(0,0,0,0.5)'">⚙️</a>
+
+</body>
+</html>
